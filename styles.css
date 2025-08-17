@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4e5d6c, #7a8a99);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.calculator-container {
+  text-align: center;
+}
+
+.calculator-container h1 {
+  font-family: 'Roboto Slab', serif;
+  font-size: 36px;
+  color: #f1c40f;
+  margin-bottom: 25px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+  letter-spacing: 1px;
+}
+
+.calculator {
+  background-color: #f5f5f7;
+  padding: 25px;
+  max-width: 360px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+#display {
+  width: 100%;
+  padding: 15px;
+  font-size: 28px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  text-align: right;
+  background-color: #e9ecef;
+  color: #333;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  padding: 15px;
+  font-size: 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s, box-shadow 0.2s;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.clear,
+.delete {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.number,
+.decimal {
+  background-color: #dfe4ea;
+  color: #2f3640;
+}
+
+.operator {
+  background-color: #3498db;
+  color: #fff;
+}
+
+.equal {
+  background-color: #2ecc71;
+  color: #fff;
+  grid-row: span 2;
+}
